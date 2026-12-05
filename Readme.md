@@ -1,49 +1,96 @@
-### Olá, eu sou o Matheus Mendes 👋
+# 👋 Hi, I'm Matheus Mendes
 
-<p align="center">
-  <a href="https://github.com/mm490514">    
-  </a>
+### Fullstack Developer | Software Engineer
+
+💻 Fullstack developer focused on building and maintaining business and financial systems.
+
+⚙️ Experienced with **PHP, Laravel, .NET, JavaScript and relational databases**.
+
+🚀 Constantly improving my skills in software architecture, clean code, scalability and software engineering best practices.
+
+---
+
+## 🛠️ Tech Stack
+
+### Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,dotnet" />
+</p>
+
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=javascript,html,css" />
+</p>
+
+### Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" />
+</p>
+
+### Tools & DevOps
+<p>
+  <img src="https://skillicons.dev/icons?i=git,docker,azure" />
 </p>
 
 ---
 
-## 💻 Tecnologias que uso no dia a dia
+## 📌 Featured Projects
 
-<p align="center">  
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" />&nbsp;&nbsp;
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" />&nbsp;&nbsp;
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" />&nbsp;&nbsp;  
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg" />&nbsp;&nbsp;
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-plain-wordmark.svg" />&nbsp;&nbsp;
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" />&nbsp;&nbsp;
-  <img height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain-wordmark.svg" />&nbsp;&nbsp;
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg" />&nbsp;&nbsp;
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain-wordmark.svg" />
-</p>
+### 💰 Financial Management System
+Personal finance management application.
+
+- Backend: Laravel
+- Frontend: React + TypeScript
+- Database: PostgreSQL
+- Features: Financial transactions, categories, budgets and dashboards
+
+<!-- Add your project repository link here -->
+
+---
+
+### 🚀 More Projects Coming Soon
+
+Exploring software architecture, scalable applications and modern development practices.
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mm490514&theme=dark" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mm490514&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mm490514&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mm490514&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-## 🚀 Sobre mim
+## 📚 Currently Learning
 
-- 💼 Desenvolvedor focado em fullstack e sistemas financeiros  
-- ⚙️ Experiência com **Laravel, .NET e bancos relacionais**  
-- 📈 Sempre buscando evoluir em arquitetura e boas práticas  
-- 🧠 Estudando constantemente engenharia de software  
+- Software Architecture & Design Patterns
+- Clean Code & SOLID Principles
+- Cloud Computing & DevOps
+- Distributed Systems & Microservices
+- Advanced Backend Development
 
 ---
 
-## 📫 Contato
+## 📫 Connect with Me
+
+<p align="left">
+  <a href="https://github.com/mm490514">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="SEU_LINKEDIN_AQUI">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+---
 
 <p align="center">
-  <a href="https://github.com/mm490514">
-    <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+  <i>Building better software, one commit at a time.</i>
 </p>
