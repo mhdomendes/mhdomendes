@@ -33,7 +33,7 @@
 
 ## 🚀 Sobre mim
 
-- 💼 Desenvolvedor focado em backend e sistemas SaaS  
+- 💼 Desenvolvedor focado em fullstack e sistemas financeiros  
 - ⚙️ Experiência com **Laravel, .NET e bancos relacionais**  
 - 📈 Sempre buscando evoluir em arquitetura e boas práticas  
 - 🧠 Estudando constantemente engenharia de software  
